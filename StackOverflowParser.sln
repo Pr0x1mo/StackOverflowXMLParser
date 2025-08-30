@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StackOverflowParser", "StackOverflowParser\StackOverflowParser.csproj", "{A6E75142-C54F-4108-A00C-5612DA147150}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6E75142-C54F-4108-A00C-5612DA147150}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6E75142-C54F-4108-A00C-5612DA147150}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6E75142-C54F-4108-A00C-5612DA147150}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6E75142-C54F-4108-A00C-5612DA147150}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2D5AD6D-FDFC-4D65-B5AE-0CA40AF76517}
+	EndGlobalSection
+EndGlobal
